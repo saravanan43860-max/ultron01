@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+body { @apply bg-hull text-bone font-body antialiased; }
+:focus-visible { outline: 2px solid #F0542D; outline-offset: 2px; }
+@keyframes core-pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+.core { animation: core-pulse 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .core { animation: none; } }
